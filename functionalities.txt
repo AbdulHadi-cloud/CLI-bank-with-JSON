@@ -1,0 +1,12 @@
+
+
+functionalities to add:
+    deposit money
+    withdraw money
+    transfer money
+    view balance
+    transaction history with accurate time and date
+    keep permanent memory of accounts and data
+    keep individual unique account pin codes
+
+
